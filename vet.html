@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Veterinário Reprodução Bovina</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+body {
+  scroll-behavior: smooth;
+  background: url("https://images.unsplash.com/photo-1500595046743-cd271d694d30") no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* overlay escuro */
+.overlay {
+  background: rgba(0,0,0,0.65);
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  text-shadow: 2px 2px 6px black;
+}
+
+.section {
+  padding: 70px 0;
+}
+
+.section-box {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.icon {
+  font-size: 40px;
+  color: #198754;
+}
+
+.gallery img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 999;
+}
+
+footer {
+  background:#222;
+  color:white;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Dr. Veterinário</a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero overlay" id="inicio">
+  <div class="container text-center">
+    <h1 class="display-4">Especialista em Reprodução Bovina</h1>
+    <p class="lead">Tecnologia, genética e resultados para o seu rebanho</p>
+    <a href="#contato" class="btn btn-success btn-lg">Agendar Atendimento</a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section overlay" id="sobre">
+  <div class="container">
+    <div class="section-box text-center">
+      <h2>Sobre</h2>
+      <p>
+        Médico Veterinário especializado em reprodução bovina, com ampla experiência em
+        inseminação artificial, manejo reprodutivo, diagnóstico de gestação e melhoramento genético.
+        Atendimento técnico personalizado para propriedades rurais.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section overlay" id="servicos">
+  <div class="container">
+    <div class="section-box">
+      <h2 class="text-center mb-4">Serviços</h2>
+      <div class="row text-center">
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">🐄</div>
+          <h5>Inseminação Artificial (IATF)</h5>
+          <p>Protocolos modernos para maior taxa de prenhez.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">🧬</div>
+          <h5>Melhoramento Genético</h5>
+          <p>Planejamento genético do rebanho.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">🔬</div>
+          <h5>Diagnóstico de Gestação</h5>
+          <p>Ultrassonografia e acompanhamento.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">📋</div>
+          <h5>Controle Reprodutivo</h5>
+          <p>Protocolos hormonais e manejo.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">🏥</div>
+          <h5>Consultoria Técnica</h5>
+          <p>Assistência veterinária especializada.</p>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="icon">📊</div>
+          <h5>Planejamento Produtivo</h5>
+          <p>Resultados e eficiência reprodutiva.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section overlay" id="galeria">
+  <div class="container">
+    <div class="section-box">
+      <h2 class="text-center mb-4">Galeria</h2>
+      <div class="row gallery">
+        <div class="col-md-4 mb-3"><img src="https://picsum.photos/400/300?1" class="img-fluid rounded"></div>
+        <div class="col-md-4 mb-3"><img src="https://picsum.photos/400/300?2" class="img-fluid rounded"></div>
+        <div class="col-md-4 mb-3"><img src="https://picsum.photos/400/300?3" class="img-fluid rounded"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section overlay" id="depoimentos">
+  <div class="container">
+    <div class="section-box">
+      <h2 class="text-center mb-4">Depoimentos</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"Excelente profissional, aumentamos a taxa de prenhez do rebanho."</p>
+            <strong>- Produtor Rural</strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"Trabalho sério e resultados comprovados."</p>
+            <strong>- Fazenda São João</strong>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <p>"Recomendo pelo profissionalismo e conhecimento técnico."</p>
+            <strong>- Cliente</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section overlay" id="contato">
+  <div class="container">
+    <div class="section-box">
+      <h2 class="text-center mb-4">Contato</h2>
+
+      <form>
+        <div class="row">
+          <div class="col-md-6 mb-3">
+            <input type="text" class="form-control" placeholder="Nome" required>
+          </div>
+          <div class="col-md-6 mb-3">
+            <input type="email" class="form-control" placeholder="Email" required>
+          </div>
+          <div class="col-md-12 mb-3">
+            <textarea class="form-control" rows="4" placeholder="Mensagem"></textarea>
+          </div>
+          <div class="col-md-12 text-center">
+            <button class="btn btn-success btn-lg">Enviar Mensagem</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="text-center mt-4">
+        <p><strong>Telefone:</strong> (00) 99999-9999</p>
+        <p><strong>Email:</strong> contato@vetbovino.com.br</p>
+        <p><strong>Região:</strong> Sul do Brasil</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center p-3">
+  © 2026 - Veterinário Especialista em Reprodução Bovina
+</footer>
+
+<a href="https://wa.me/5500000000000" class="whatsapp" target="_blank">WhatsApp</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
